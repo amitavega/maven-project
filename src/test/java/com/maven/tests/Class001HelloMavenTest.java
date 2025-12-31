@@ -10,7 +10,7 @@ public class Class001HelloMavenTest {
 		WebDriver driver = new ChromeDriver();
 		
 		driver.get("https://www.google.com");
-		System.out.println(driver.getTitle());
+		System.out.println("Testing Jenkins auto trigger");
 		
 		driver.quit();
 	}
